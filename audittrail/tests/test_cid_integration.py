@@ -137,8 +137,9 @@ class TestCIDConcatenation:
     ) -> None:
         """External CID is concatenated with generated CID."""
         external_cid = 'external-lab-abc123'
-    
+
         response = client.get('/', HTTP_X_CORRELATION_ID=external_cid)
+        response_cid = response['X-Correlation-ID']
         # Should show concatenation if working
         # With CID_CONCATENATE_IDS=True, response should contain:
         # "external-lab-abc123, <generated-uuid>"
