@@ -11,6 +11,7 @@ from cid.locals import get_cid, set_cid
 from django.conf import settings
 from django.test import Client
 
+
 class TestCorrelationIDBasics:
     """Low-level CID functionality tests."""
 
@@ -149,7 +150,7 @@ class TestCIDConcatenation:
                 response_cid,
             )
         )
-    
+
     # Should be concatenated with comma
         assert ',' in response_cid, (
             'Expected concatenation with comma: {}'.format(
