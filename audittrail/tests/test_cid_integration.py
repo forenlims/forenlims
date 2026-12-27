@@ -132,9 +132,9 @@ internally generated CIDs when CID_CONCATENATE_IDS is enabled.
 class TestCIDConcatenation:
   """Test CID concatenation with external systems."""
 
-  def test_external_cid_is_concatenated_with_internal(
-    self, client: Client
-  ) -> None:
+    def test_external_cid_is_concatenated_with_internal(
+        self, client: Client
+    ) -> None:
     """External CID is concatenated with generated CID."""
     external_cid = 'external-lab-abc123'
 
